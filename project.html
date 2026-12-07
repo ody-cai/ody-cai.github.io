@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f3ee" />
+  <meta name="description" content="ody-cai 项目详情。" />
+  <link rel="icon" href="/public/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+  <title>项目详情 — ody-cai</title>
+</head>
+<body class="project-detail-body">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header detail-site-header">
+    <a class="wordmark" id="detail-wordmark" href="/?lang=zh" aria-label="ODY CAI 首页">
+      <span class="brand-name">ODY CAI<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="site-nav" aria-label="主要导航">
+      <a class="detail-home-link" id="detail-home-link" href="/?lang=zh#work">返回作品集 <span aria-hidden="true">↗</span></a>
+      <button class="language-toggle" id="detail-language-toggle" type="button" aria-label="切换到 English" aria-pressed="false">EN</button>
+    </nav>
+  </header>
+
+  <main id="main" class="project-detail-main section-shell">
+    <div class="detail-topline">
+      <a class="detail-back-link" id="detail-back-link" href="/?lang=zh#work">← 返回项目列表</a>
+      <span id="detail-index">PROJECT / 01</span>
+    </div>
+
+    <section class="detail-hero" aria-labelledby="detail-title">
+      <div class="detail-copy">
+        <p class="eyebrow detail-kicker" id="detail-kicker">精选项目 / 项目介绍</p>
+        <h1 id="detail-title">项目详情</h1>
+        <p class="detail-summary" id="detail-summary"></p>
+        <div class="detail-meta" id="detail-meta"></div>
+        <div class="detail-actions" id="detail-actions"></div>
+      </div>
+      <div class="detail-art" id="detail-art" aria-label="项目主题视觉"></div>
+    </section>
+
+    <section class="detail-context detail-page-section" data-detail-content aria-labelledby="context-title">
+      <article class="detail-problem">
+        <p class="eyebrow detail-section-kicker" id="context-kicker">01 / 背景与目标</p>
+        <h2 id="context-title">要解决什么问题</h2>
+        <p id="detail-problem"></p>
+      </article>
+      <aside class="detail-audience" aria-labelledby="audience-title">
+        <p class="eyebrow detail-section-kicker" id="audience-kicker">适用人群</p>
+        <h2 id="audience-title">谁会使用</h2>
+        <p id="detail-audience"></p>
+      </aside>
+    </section>
+
+    <section class="detail-workflow detail-page-section" data-detail-content aria-labelledby="workflow-title">
+      <div class="detail-section-heading">
+        <div>
+          <p class="eyebrow detail-section-kicker" id="workflow-kicker">02 / 使用流程</p>
+          <h2 id="workflow-title">从开始到完成</h2>
+        </div>
+        <p class="detail-section-intro" id="workflow-intro"></p>
+      </div>
+      <ol class="detail-flow-list" id="detail-workflow"></ol>
+    </section>
+
+    <section class="detail-features detail-page-section" data-detail-content aria-labelledby="features-title">
+      <div class="detail-section-heading">
+        <div>
+          <p class="eyebrow detail-section-kicker" id="features-kicker">03 / 功能拆解</p>
+          <h2 id="features-title">主要功能</h2>
+        </div>
+        <p class="detail-section-intro" id="features-intro"></p>
+      </div>
+      <div class="detail-feature-grid" id="detail-features"></div>
+    </section>
+
+    <section class="detail-implementation detail-page-section" data-detail-content aria-labelledby="implementation-title">
+      <div class="detail-section-heading detail-implementation-heading">
+        <div>
+          <p class="eyebrow detail-section-kicker" id="implementation-kicker">04 / 技术实现</p>
+          <h2 id="implementation-title">系统如何构成</h2>
+        </div>
+        <p class="detail-section-intro" id="implementation-intro"></p>
+      </div>
+      <div class="detail-architecture-grid" id="detail-architecture"></div>
+    </section>
+
+    <section class="detail-operations detail-page-section" data-detail-content aria-labelledby="operations-title">
+      <div class="detail-section-heading">
+        <div>
+          <p class="eyebrow detail-section-kicker" id="operations-kicker">05 / 运行与部署</p>
+          <h2 id="operations-title">如何运行</h2>
+        </div>
+        <p class="detail-section-intro" id="operations-intro"></p>
+      </div>
+      <div class="detail-operation-grid" id="detail-operations"></div>
+    </section>
+
+    <section class="detail-boundaries detail-page-section" data-detail-content aria-labelledby="boundaries-title">
+      <div class="detail-boundary-heading">
+        <p class="eyebrow detail-section-kicker" id="boundaries-kicker">06 / 范围与边界</p>
+        <h2 id="boundaries-title">使用前需要知道</h2>
+        <p id="boundaries-intro"></p>
+      </div>
+      <ul id="detail-boundaries"></ul>
+    </section>
+
+    <section class="detail-tech detail-page-section" data-detail-content aria-labelledby="tech-title">
+      <div>
+        <p class="eyebrow detail-section-kicker" id="tech-kicker">07 / 技术栈</p>
+        <h2 id="tech-title">开发语言与技术</h2>
+      </div>
+      <div class="tag-list detail-tags" id="detail-tags"></div>
+    </section>
+  </main>
+
+  <footer class="detail-footer section-shell">
+    <a id="detail-footer-link" href="/?lang=zh#work">← 返回全部项目</a>
+    <span class="detail-footer-note" id="detail-footer-note">项目介绍依据对应公开仓库资料整理。</span>
+    <a class="footer-brand" id="detail-footer-brand" href="/?lang=zh">ODY CAI<span>.</span></a>
+  </footer>
+
+  <script src="/project-detail.js" defer></script>
+</body>
+</html>
